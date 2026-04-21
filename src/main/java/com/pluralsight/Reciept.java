@@ -1,7 +1,9 @@
 package com.pluralsight;
+        // Part 3
 
         public class Reciept {
             public static void main(String[] args) {
+
                 //it's a fruit(claim)
                 String item ="Avocado";;
                 System.out.println("This is what you bought"+ item);
