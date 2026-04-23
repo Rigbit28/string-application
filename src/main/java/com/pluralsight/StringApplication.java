@@ -37,6 +37,7 @@ public class StringApplication {
         boolean isItRaining;
         isItRaining = Boolean.parseBoolean("True");
         System.out.println("is it raining outside"+ isItRaining);
+        /
 
 
 
